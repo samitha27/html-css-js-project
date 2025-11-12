@@ -1,0 +1,19 @@
+body{
+    box-shadow: 0 0 10px crimson;
+    width:800px;
+    height:600px;
+    padding:30px;
+    
+}
+#wishlist{
+    font-style: oblique;
+}
+#cards{
+    display:flex;
+    gap:30px;
+    
+}
+.card{
+    box-shadow: 0 0 10px darkcyan;
+    padding:15px;
+}
